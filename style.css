@@ -49,3 +49,5 @@ textarea.code{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;height:120px}
 #code{font-size:26px;letter-spacing:4px;text-align:center;height:60px}
 button.quit{background:none;color:#ff9a9a}
 video{width:100%;border-radius:14px;background:#000;display:block;margin-top:12px}
+.sure{display:flex;align-items:center;gap:12px;font-size:16px;color:#f1f2ee;margin:14px 0}
+.sure input{appearance:auto;-webkit-appearance:auto;width:24px;min-height:24px;height:24px;flex:none;padding:0;accent-color:#a9d6b4}
