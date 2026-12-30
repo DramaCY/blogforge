@@ -1,0 +1,1 @@
+{"name": "BlogForge 관리자", "short_name": "블로그 관리자", "lang": "ko", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#101211", "theme_color": "#101211", "icons": [{"src": "icon.png", "sizes": "180x180", "type": "image/png"}]}
